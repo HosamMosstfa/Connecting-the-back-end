@@ -1,0 +1,4 @@
+﻿global using FluentValidation;
+global using SmartIndustrialRecruitment.Abstractions;
+global using SmartIndustrialRecruitment.Abstractions.Consts;
+global using SmartIndustrialRecruitment.Errors;

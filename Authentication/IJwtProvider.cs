@@ -1,0 +1,9 @@
+﻿using SmartIndustrialRecruitment.Entities.Identity;
+
+namespace SmartIndustrialRecruitment.Authentication;
+
+public interface IJwtProvider
+{
+	(string token, int expiresIn) GenerateToken(ApplicationUser user, IEnumerable<string> roles);
+	string? ValidateToken(string token);
+}
